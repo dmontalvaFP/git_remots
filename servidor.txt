@@ -1,3 +1,4 @@
 Nombre: servidor01
 Sistema operativo: Ubuntu Server
-Memoria RAM: 8 GB
+Memoria RAM: 16 GB
+Direccion IP: 192.168.1.100
